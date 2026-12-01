@@ -1,0 +1,38 @@
+h1{
+    color: blueviolet;
+    font-size: 50px;
+
+
+
+    margin: 100px 150px 100px 80px;
+
+    margin: 1px;
+
+    margin: 25px 50px 75px;
+}
+
+/*
+div{
+    height: 200px;
+    width: 50%;
+
+
+    background-color: aliceblue;
+    padding: 50px 30px 50px 80px;
+}
+    */
+
+    div{
+        width: 300px;
+        border: 15px solid green;
+        padding: 50px;
+        margin: 20px;
+    }
+
+    p{
+        color: #f00;
+    }
+
+    P{
+        background-color: blue;
+    }
